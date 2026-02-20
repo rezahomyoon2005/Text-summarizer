@@ -1,4 +1,4 @@
-````markdown
+
 # Hybrid Text Summarization Project
 ### Extractive + Abstractive + Evaluation
 
@@ -98,6 +98,7 @@ This project implemented and compared three approaches to text summarization:
 * Quantitative evaluation using **ROUGE** and **BARTScore** provides clear evidence of strengths and weaknesses of each method.
 
 ---
+
 
 
 
